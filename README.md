@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://github.com/Moissanite-Labs/silitrain">GitHub</a> |
-  <a href="https://github.com/Moissanite-Labs/silitrain/issues/1">Breakthrough Tracker</a> |
+  <a href="https://github.com/Moissanite-Labs/train">GitHub</a> |
+  <a href="https://github.com/Moissanite-Labs/train/issues/1">Breakthrough Tracker</a> |
   <a href="LICENSE">Apache-2.0 License</a>
 </p>
 
-# SiliTrain (`Moissanite-Labs/silitrain`)
+# Train (`Moissanite-Labs/train`)
 
-**SiliTrain** is a zero-dependency, zero-backpropagation (`0 B` backprop) Evolutionary Strategies (`ES`) training, prefix-hoisting, functor-adapted valve, and calibration library extracted for quantized and recurrent large language models across the **Moissanite Labs** stack (`SiliQuant`, `SiliQwen`, `SiliGemma`, and `Silqing`).
+**Train** is a zero-dependency, zero-backpropagation (`0 B` backprop) Evolutionary Strategies (`ES`) training, prefix-hoisting, functor-adapted valve, and calibration library extracted for quantized and recurrent large language models across the **Moissanite Labs** stack (`Quant`, `Qwen`, `Gemma`, and `Qing`).
 
 Every core algorithm in `silitrain` runs deterministically in pure Python 3.11+ (`dependencies = []`, zero PyTorch or GPU requirement for core contracts and tests), enforces strict calibration/evaluation split isolation, and verifies bit-identical execution across `-I -B`, `-I -O -B`, and `-I -B -W error`.
 
@@ -73,8 +73,8 @@ Every core algorithm in `silitrain` runs deterministically in pure Python 3.11+ 
 ## Quick Start & Verification
 
 ```bash
-git clone https://github.com/Moissanite-Labs/silitrain.git
-cd silitrain
+git clone https://github.com/Moissanite-Labs/train.git
+cd train
 
 # Optional editable install (zero runtime dependencies)
 python3 -m pip install --no-build-isolation --no-deps -e .
@@ -124,12 +124,12 @@ step = calibrate_riccati_cayley_step(
 
 ## Related Moissanite Labs Stack Repositories
 
-- **[Moissanite-Labs/siliquant](https://github.com/Moissanite-Labs/siliquant):** `A_16` Extended Hamming lattice theory, gauges, and bit-packed codecs
-- **[Moissanite-Labs/silikernels](https://github.com/Moissanite-Labs/silikernels):** Zero-spill `sm_86` CUDA & `AVX-512` VBMI/VNNI inference kernels
+- **[Moissanite-Labs/quant](https://github.com/Moissanite-Labs/quant):** `A_16` Extended Hamming lattice theory, gauges, and bit-packed codecs
+- **[Moissanite-Labs/kernels](https://github.com/Moissanite-Labs/kernels):** Zero-spill `sm_86` CUDA & `AVX-512` VBMI/VNNI inference kernels
 - **[Moissanite-Labs/holoemit](https://github.com/Moissanite-Labs/holoemit):** Formally verified `Lean 4.36.0` zero-spill PTX / `AVX-512` compiler
 - **[Moissanite-Labs/holosphere](https://github.com/Moissanite-Labs/holosphere):** Kernel-isomorphic $SU(2) \cong S^3$ hypersphere transformer architecture
-- **[Moissanite-Labs/silisense](https://github.com/Moissanite-Labs/silisense):** Fail-closed silicon physics telemetry, governor, and EDP autotuner
-- **[Moissanite-Labs/siliqwen](https://github.com/Moissanite-Labs/siliqwen)** · **[Moissanite-Labs/siligemma](https://github.com/Moissanite-Labs/siligemma)** · **[Moissanite-Labs/silqing](https://github.com/Moissanite-Labs/silqing):** Flagship quantized LLM runtimes
+- **[Moissanite-Labs/sense](https://github.com/Moissanite-Labs/sense):** Fail-closed silicon physics telemetry, governor, and EDP autotuner
+- **[Moissanite-Labs/qwen](https://github.com/Moissanite-Labs/qwen)** · **[Moissanite-Labs/gemma](https://github.com/Moissanite-Labs/gemma)** · **[Moissanite-Labs/qing](https://github.com/Moissanite-Labs/qing):** Flagship quantized LLM runtimes
 
 ---
 
