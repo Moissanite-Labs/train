@@ -1,0 +1,2069 @@
+{
+  "config": {
+    "auroc": "pooled one-vs-rest, half credit for ties",
+    "calibration": "stratified antithetic 8D block frames, nested prefixes",
+    "coactivation": "fraction of non-target cosine scores > 0.5",
+    "concepts": 32,
+    "d": 64,
+    "n_cal": [
+      24,
+      32,
+      48,
+      64,
+      128,
+      512
+    ],
+    "n_eval": 160,
+    "population_pr": "analytic W Sigma W^T, distinct from empirical PR",
+    "pr": "centered evaluation covariance, trace^2 / Frobenius norm^2",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "shrinkage": "0.15",
+    "tiny_reg": "1e-09",
+    "zca_reg": "1e-06"
+  },
+  "exact": {
+    "bounds": {
+      "geometric": {
+        "lower_slack": "10795/4096",
+        "passed": true,
+        "pr": "765/257",
+        "upper_slack": "109735/16384"
+      },
+      "isotropic": {
+        "lower_slack": "2744",
+        "passed": true,
+        "pr": "8",
+        "upper_slack": "0"
+      },
+      "k_spike": {
+        "lower_slack": "36960",
+        "passed": true,
+        "pr": "44521/7561",
+        "upper_slack": "439383"
+      },
+      "rank_one": {
+        "lower_slack": "0",
+        "passed": true,
+        "pr": "1",
+        "upper_slack": "7"
+      },
+      "single_spike": {
+        "lower_slack": "5642",
+        "passed": true,
+        "pr": "165649/160007",
+        "upper_slack": "1114407"
+      }
+    },
+    "cos2_margin_drift": "0",
+    "integer_witness": [
+      [
+        1,
+        4,
+        24,
+        4,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "krein": {
+      "congruences": [
+        {
+          "W": [
+            "-7/2",
+            "-1/2",
+            "-1/8",
+            "2/9"
+          ],
+          "det_W": "-121/144",
+          "det_form": "-14641/20736",
+          "passed": true,
+          "preimage": [
+            "-104/121",
+            "486/121"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "9",
+            "-7/2",
+            "2/9",
+            "0"
+          ],
+          "det_W": "7/9",
+          "det_form": "-49/81",
+          "passed": true,
+          "preimage": [
+            "9/2",
+            "79/7"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "7/2",
+            "-1/3",
+            "-4/5",
+            "-1/3"
+          ],
+          "det_W": "-43/30",
+          "det_form": "-1849/900",
+          "passed": true,
+          "preimage": [
+            "0",
+            "-3"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-8/3",
+            "7/8",
+            "1",
+            "-3/2"
+          ],
+          "det_W": "25/8",
+          "det_form": "-625/64",
+          "passed": true,
+          "preimage": [
+            "-19/25",
+            "-88/75"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "3",
+            "3/4",
+            "-3/4",
+            "-8/7"
+          ],
+          "det_W": "-321/112",
+          "det_form": "-103041/12544",
+          "passed": true,
+          "preimage": [
+            "212/321",
+            "-140/107"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-8/3",
+            "9/4",
+            "0",
+            "-7/8"
+          ],
+          "det_W": "7/3",
+          "det_form": "-49/9",
+          "passed": true,
+          "preimage": [
+            "-75/56",
+            "-8/7"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "5/8",
+            "2/7",
+            "-5",
+            "3/5"
+          ],
+          "det_W": "101/56",
+          "det_form": "-10201/3136",
+          "passed": true,
+          "preimage": [
+            "88/505",
+            "315/101"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "5/8",
+            "8/7",
+            "-1",
+            "8"
+          ],
+          "det_W": "43/7",
+          "det_form": "-1849/49",
+          "passed": true,
+          "preimage": [
+            "48/43",
+            "91/344"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "3/4",
+            "1/2",
+            "-4",
+            "3"
+          ],
+          "det_W": "17/4",
+          "det_form": "-289/16",
+          "passed": true,
+          "preimage": [
+            "10/17",
+            "19/17"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "3",
+            "-3",
+            "-3/7",
+            "-1/4"
+          ],
+          "det_W": "-57/28",
+          "det_form": "-3249/784",
+          "passed": true,
+          "preimage": [
+            "-77/57",
+            "-32/19"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-1/2",
+            "5/6",
+            "-1/3",
+            "-1"
+          ],
+          "det_W": "7/9",
+          "det_form": "-49/81",
+          "passed": true,
+          "preimage": [
+            "-33/14",
+            "-3/14"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-1",
+            "5/2",
+            "-1",
+            "1"
+          ],
+          "det_W": "3/2",
+          "det_form": "-9/4",
+          "passed": true,
+          "preimage": [
+            "-1",
+            "0"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "2",
+            "-5/4",
+            "1/2",
+            "9/4"
+          ],
+          "det_W": "41/8",
+          "det_form": "-1681/64",
+          "passed": true,
+          "preimage": [
+            "28/41",
+            "12/41"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "5/2",
+            "-9/8",
+            "-2",
+            "-3"
+          ],
+          "det_W": "-39/4",
+          "det_form": "-1521/16",
+          "passed": true,
+          "preimage": [
+            "5/26",
+            "-6/13"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-1",
+            "-1/5",
+            "3",
+            "-5/8"
+          ],
+          "det_W": "49/40",
+          "det_form": "-2401/1600",
+          "passed": true,
+          "preimage": [
+            "-17/49",
+            "-160/49"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "-5/6",
+            "0",
+            "6",
+            "1/3"
+          ],
+          "det_W": "-5/18",
+          "det_form": "-25/324",
+          "passed": true,
+          "preimage": [
+            "-6/5",
+            "123/5"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "1/2",
+            "-3/5",
+            "-5/3",
+            "-9/4"
+          ],
+          "det_W": "-17/8",
+          "det_form": "-289/64",
+          "passed": true,
+          "preimage": [
+            "66/85",
+            "-52/51"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "0",
+            "-9/5",
+            "-1",
+            "-9"
+          ],
+          "det_W": "-9/5",
+          "det_form": "-81/25",
+          "passed": true,
+          "preimage": [
+            "4",
+            "-5/9"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "1",
+            "2",
+            "-3",
+            "7/2"
+          ],
+          "det_W": "19/2",
+          "det_form": "-361/4",
+          "passed": true,
+          "preimage": [
+            "3/19",
+            "8/19"
+          ],
+          "quadratic": "0"
+        },
+        {
+          "W": [
+            "0",
+            "-5/7",
+            "4/9",
+            "-5/2"
+          ],
+          "det_W": "20/63",
+          "det_form": "-400/3969",
+          "passed": true,
+          "preimage": [
+            "-45/8",
+            "-7/5"
+          ],
+          "quadratic": "0"
+        }
+      ],
+      "negative_direction": [
+        0,
+        1
+      ],
+      "negative_form": "-1",
+      "null_form": "0",
+      "null_vector": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    "margin_ok": true,
+    "obstruction": {
+      "iso": {
+        "comparison_without_x_norm": [
+          "25/17",
+          "1/5"
+        ],
+        "cos2": [
+          "25/34",
+          "1/10"
+        ],
+        "cos2_margin": "54/85",
+        "integer_cos": [
+          "4/25",
+          "1/25"
+        ],
+        "integer_margin": "3/25",
+        "pr": "8"
+      },
+      "spike": {
+        "comparison_without_x_norm": [
+          "10201/26",
+          "40000/101"
+        ],
+        "cos2": [
+          "10201/10426",
+          "40000/40501"
+        ],
+        "cos2_margin": "-9699/1053026",
+        "integer_cos": [
+          "1/8",
+          "5/8"
+        ],
+        "integer_margin": "-1/2",
+        "pr": "165649/160007"
+      },
+      "white": {
+        "comparison_without_x_norm": [
+          "25/17",
+          "1/5"
+        ],
+        "cos2": [
+          "25/34",
+          "1/10"
+        ],
+        "cos2_margin": "54/85",
+        "integer_cos": [
+          "4/25",
+          "1/25"
+        ],
+        "integer_margin": "3/25",
+        "pr": "8"
+      }
+    },
+    "witnesses": {
+      "HistoConceptBench_3": {
+        "alpha": 50,
+        "below_six": true,
+        "d": 64,
+        "expected_below_six": true,
+        "formula_ok": true,
+        "k": 3,
+        "pr": "44521/7561",
+        "threshold_check_ok": true,
+        "upper": "44521/7500"
+      },
+      "HistoConceptBench_5_alpha150": {
+        "alpha": 150,
+        "below_six": true,
+        "d": 64,
+        "expected_below_six": true,
+        "formula_ok": true,
+        "k": 5,
+        "pr": "654481/112559",
+        "threshold_check_ok": true,
+        "upper": "654481/112500"
+      },
+      "HistoConceptBench_5_alpha40_boundary": {
+        "alpha": 40,
+        "below_six": false,
+        "d": 64,
+        "expected_below_six": false,
+        "formula_ok": true,
+        "k": 5,
+        "pr": "67081/8059",
+        "threshold_check_ok": true,
+        "upper": "67081/8000"
+      },
+      "transverse-interp": {
+        "alpha": 6000,
+        "below_six": true,
+        "d": 64,
+        "expected_below_six": true,
+        "formula_ok": true,
+        "k": 3,
+        "pr": "326199721/108000061",
+        "threshold_check_ok": true,
+        "upper": "326199721/108000000"
+      }
+    }
+  },
+  "gates": {
+    "HistoConceptBench_3_formula": true,
+    "HistoConceptBench_3_threshold": true,
+    "HistoConceptBench_5_alpha150_formula": true,
+    "HistoConceptBench_5_alpha150_threshold": true,
+    "HistoConceptBench_5_alpha40_boundary_formula": true,
+    "HistoConceptBench_5_alpha40_boundary_threshold": true,
+    "exact_bounds": true,
+    "exact_krein": true,
+    "exact_margins": true,
+    "null": true,
+    "raw": true,
+    "small_n": true,
+    "transverse-interp_formula": true,
+    "transverse-interp_threshold": true,
+    "white": true
+  },
+  "passed": true,
+  "r5": {
+    "R5_CTRL_1_RANDOM_ORTHOGONAL_ROTATION": true,
+    "R5_CTRL_2_SMALL_NCAL_NOISE_AMPLIFICATION": true,
+    "R5_CTRL_3_SHUFFLED_CONCEPT_LABELS": true,
+    "R5_CTRL_4_INDEFINITE_KREIN_FAIL_CLOSED": true,
+    "R5_CTRL_5_UNIFORM_SCALING_INVARIANCE": true,
+    "R5_CTRL_6_TIE_RANK_PERMUTATION_BIAS": true
+  },
+  "seeds": [
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.991010584677",
+        "coactivation": "0",
+        "margin10": "0.132312686019",
+        "population_pr": "64",
+        "pr": "56.7376210401"
+      },
+      "orthogonality_error": "1.11022302463e-16",
+      "raw": {
+        "auroc": "0.386682207661",
+        "coactivation": "0.538709677419",
+        "margin10": "-0.186900760414",
+        "population_pr": "3.31233114125",
+        "pr": "2.76145564196"
+      },
+      "rotated": {
+        "auroc": "0.386682207661",
+        "coactivation": "0.538709677419",
+        "margin10": "-0.186900760414",
+        "pr": "2.76145564196"
+      },
+      "scaled": {
+        "auroc": "0.386682207661",
+        "coactivation": "0.538709677419",
+        "margin10": "-0.186900760414",
+        "pr": "2.76145564196"
+      },
+      "seed": 101,
+      "shuffled": {
+        "auroc": "0.57197202621",
+        "coactivation": "0",
+        "margin10": "-0.104000228508"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.978030493952",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.101264044194",
+            "max_gain": "0.581283703837",
+            "population_pr": "46.3934449513",
+            "pr": "36.6273093588"
+          },
+          "tiny": {
+            "auroc": "0.49615171371",
+            "calibration_rank": 29,
+            "coactivation": "0.00100806451613",
+            "margin10": "-0.18213149254",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000287"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.976655745968",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0976441932619",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "39.4791682429"
+          },
+          "tiny": {
+            "auroc": "0.526117691532",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.135870134487",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000112"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.967298387097",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0912026265597",
+            "max_gain": "0.578284904441",
+            "population_pr": "45.7111284073",
+            "pr": "34.1690898019"
+          },
+          "tiny": {
+            "auroc": "0.522571824597",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.138946500422",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000127"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.977042590726",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0992584839791",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "38.3129987412"
+          },
+          "tiny": {
+            "auroc": "0.524931955645",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.142733544725",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000134"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.9810546875",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.105962142482",
+            "max_gain": "0.534776745861",
+            "population_pr": "45.9857303534",
+            "pr": "35.6475920034"
+          },
+          "tiny": {
+            "auroc": "0.987182459677",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.124028628036",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "52.5721476338"
+          },
+          "zca": {
+            "auroc": "0.987182459677",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.124028637307",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453066",
+            "pr": "52.572154082"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.975320060484",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0971222565686",
+            "max_gain": "0.578987595926",
+            "population_pr": "46.70201001",
+            "pr": "38.1712286247"
+          },
+          "tiny": {
+            "auroc": "0.512564264113",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "-0.151237787157",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000148"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.987182459677",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.124028637307",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453066",
+        "pr": "52.572154082"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.992838961694",
+        "coactivation": "0",
+        "margin10": "0.130732338644",
+        "population_pr": "64",
+        "pr": "57.3623088964"
+      },
+      "orthogonality_error": "1.11022302463e-16",
+      "raw": {
+        "auroc": "0.372178679435",
+        "coactivation": "0.707862903226",
+        "margin10": "-0.173951173472",
+        "population_pr": "3.31233114125",
+        "pr": "3.18994966032"
+      },
+      "rotated": {
+        "auroc": "0.372178679435",
+        "coactivation": "0.707862903226",
+        "margin10": "-0.173951173472",
+        "pr": "3.18994966032"
+      },
+      "scaled": {
+        "auroc": "0.372178679435",
+        "coactivation": "0.707862903226",
+        "margin10": "-0.173951173472",
+        "pr": "3.18994966032"
+      },
+      "seed": 102,
+      "shuffled": {
+        "auroc": "0.478113659274",
+        "coactivation": "0",
+        "margin10": "-0.148538107345"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.979066280242",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0983323271843",
+            "max_gain": "0.585147956014",
+            "population_pr": "46.2891781792",
+            "pr": "39.5945745347"
+          },
+          "tiny": {
+            "auroc": "0.536561239919",
+            "calibration_rank": 29,
+            "coactivation": "0.00161290322581",
+            "margin10": "-0.16103995311",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000287"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.97771547379",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0944037961662",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "42.022452684"
+          },
+          "tiny": {
+            "auroc": "0.540074344758",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.131996273174",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000113"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.950283518145",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0855483892576",
+            "max_gain": "0.58511014255",
+            "population_pr": "47.339421909",
+            "pr": "40.3505913026"
+          },
+          "tiny": {
+            "auroc": "0.544614415323",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.13188902751",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000124"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.977468497984",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0960012759282",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "40.840368198"
+          },
+          "tiny": {
+            "auroc": "0.539952116935",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.137853961537",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000135"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.983336693548",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.102488703678",
+            "max_gain": "0.530087642621",
+            "population_pr": "46.1541454475",
+            "pr": "38.5039483095"
+          },
+          "tiny": {
+            "auroc": "0.989596774194",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.124343551033",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.0239122179"
+          },
+          "zca": {
+            "auroc": "0.989596774194",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.12434355733",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453514",
+            "pr": "53.0239197783"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.96998109879",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0941576693996",
+            "max_gain": "0.573839952011",
+            "population_pr": "47.4744113266",
+            "pr": "41.0778840508"
+          },
+          "tiny": {
+            "auroc": "0.537322328629",
+            "calibration_rank": 18,
+            "coactivation": "0.000403225806452",
+            "margin10": "-0.140929095672",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000153"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.989596774194",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.12434355733",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453514",
+        "pr": "53.0239197783"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.990129788306",
+        "coactivation": "0",
+        "margin10": "0.127263244048",
+        "population_pr": "64",
+        "pr": "58.37946235"
+      },
+      "orthogonality_error": "2.22044604925e-16",
+      "raw": {
+        "auroc": "0.361571320565",
+        "coactivation": "0.598790322581",
+        "margin10": "-0.194017215908",
+        "population_pr": "3.31233114125",
+        "pr": "3.06591245201"
+      },
+      "rotated": {
+        "auroc": "0.361571320565",
+        "coactivation": "0.598790322581",
+        "margin10": "-0.194017215908",
+        "pr": "3.06591245201"
+      },
+      "scaled": {
+        "auroc": "0.361571320565",
+        "coactivation": "0.598790322581",
+        "margin10": "-0.194017215908",
+        "pr": "3.06591245201"
+      },
+      "seed": 103,
+      "shuffled": {
+        "auroc": "0.543978074597",
+        "coactivation": "0",
+        "margin10": "-0.119087123184"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.977512600806",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0948254016625",
+            "max_gain": "0.58031603139",
+            "population_pr": "46.3772640743",
+            "pr": "41.4810383719"
+          },
+          "tiny": {
+            "auroc": "0.489388860887",
+            "calibration_rank": 29,
+            "coactivation": "0.000604838709677",
+            "margin10": "-0.187717881701",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.000000028"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.974396421371",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0897998785774",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "44.1679985034"
+          },
+          "tiny": {
+            "auroc": "0.481731350806",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.156862720842",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000113"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.96421875",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0873385980648",
+            "max_gain": "0.579897248377",
+            "population_pr": "46.4630982205",
+            "pr": "40.8340550212"
+          },
+          "tiny": {
+            "auroc": "0.490776209677",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.154335120086",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000127"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.975837953629",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.09229054527",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "42.9026693397"
+          },
+          "tiny": {
+            "auroc": "0.493510584677",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.158800794669",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000133"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.981519657258",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.0992067060671",
+            "max_gain": "0.533368898635",
+            "population_pr": "46.0353881305",
+            "pr": "40.8824679528"
+          },
+          "tiny": {
+            "auroc": "0.985395665323",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.118090148397",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.7720142351"
+          },
+          "zca": {
+            "auroc": "0.985395665323",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.118090158855",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.97354532",
+            "pr": "53.7720230186"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.974630796371",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0919666849239",
+            "max_gain": "0.580303383918",
+            "population_pr": "46.4787575207",
+            "pr": "40.7591190465"
+          },
+          "tiny": {
+            "auroc": "0.489789566532",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "-0.164535205753",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000152"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.985395665323",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.118090158855",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.97354532",
+        "pr": "53.7720230186"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.985630040323",
+        "coactivation": "0",
+        "margin10": "0.120476433181",
+        "population_pr": "64",
+        "pr": "57.6607864366"
+      },
+      "orthogonality_error": "1.11022302463e-16",
+      "raw": {
+        "auroc": "0.369422883065",
+        "coactivation": "0.721572580645",
+        "margin10": "-0.166825607373",
+        "population_pr": "3.31233114125",
+        "pr": "3.20040526868"
+      },
+      "rotated": {
+        "auroc": "0.369422883065",
+        "coactivation": "0.721572580645",
+        "margin10": "-0.166825607373",
+        "pr": "3.20040526868"
+      },
+      "scaled": {
+        "auroc": "0.369422883065",
+        "coactivation": "0.721572580645",
+        "margin10": "-0.166825607373",
+        "pr": "3.20040526868"
+      },
+      "seed": 104,
+      "shuffled": {
+        "auroc": "0.504426663306",
+        "coactivation": "0",
+        "margin10": "-0.139163861426"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.969493447581",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0890686190493",
+            "max_gain": "0.567795965538",
+            "population_pr": "46.720165087",
+            "pr": "40.8137139199"
+          },
+          "tiny": {
+            "auroc": "0.498552167339",
+            "calibration_rank": 29,
+            "coactivation": "0.00100806451613",
+            "margin10": "-0.186122255719",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000279"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.966736391129",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0840941440382",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "43.3040827937"
+          },
+          "tiny": {
+            "auroc": "0.480990423387",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.158267786268",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.000000011"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.958746219758",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0836417406326",
+            "max_gain": "0.577120419639",
+            "population_pr": "46.8636885233",
+            "pr": "40.5726441998"
+          },
+          "tiny": {
+            "auroc": "0.484502268145",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.159218667555",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000125"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.967028729839",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0855112178785",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "41.9531573758"
+          },
+          "tiny": {
+            "auroc": "0.472299647177",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "-0.168260412494",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.000000013"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.973035534274",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.0931677141701",
+            "max_gain": "0.532942592566",
+            "population_pr": "46.0381460274",
+            "pr": "39.9242832501"
+          },
+          "tiny": {
+            "auroc": "0.981304183468",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.112082003477",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.3723729632"
+          },
+          "zca": {
+            "auroc": "0.981304183468",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.112082012557",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.973545324",
+            "pr": "53.3723809803"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.969167086694",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0883004706181",
+            "max_gain": "0.583740889416",
+            "population_pr": "47.0018666324",
+            "pr": "40.4932280134"
+          },
+          "tiny": {
+            "auroc": "0.474856350806",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "-0.169622995292",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.000000015"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.981304183468",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.112082012557",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.973545324",
+        "pr": "53.3723809803"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.989872731855",
+        "coactivation": "0",
+        "margin10": "0.131586505128",
+        "population_pr": "64",
+        "pr": "57.7832851055"
+      },
+      "orthogonality_error": "2.22044604925e-16",
+      "raw": {
+        "auroc": "0.360323840726",
+        "coactivation": "0.758669354839",
+        "margin10": "-0.173851602724",
+        "population_pr": "3.31233114125",
+        "pr": "2.95166887615"
+      },
+      "rotated": {
+        "auroc": "0.360323840726",
+        "coactivation": "0.758669354839",
+        "margin10": "-0.173851602724",
+        "pr": "2.95166887615"
+      },
+      "scaled": {
+        "auroc": "0.360323840726",
+        "coactivation": "0.758669354839",
+        "margin10": "-0.173851602724",
+        "pr": "2.95166887615"
+      },
+      "seed": 105,
+      "shuffled": {
+        "auroc": "0.529776965726",
+        "coactivation": "0",
+        "margin10": "-0.124088880682"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.977561743952",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.101303060014",
+            "max_gain": "0.570888306695",
+            "population_pr": "46.5795470358",
+            "pr": "41.1855448056"
+          },
+          "tiny": {
+            "auroc": "0.519900453629",
+            "calibration_rank": 29,
+            "coactivation": "0.000403225806452",
+            "margin10": "-0.17416353447",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000278"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.976415070565",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0960210505653",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "44.4016060859"
+          },
+          "tiny": {
+            "auroc": "0.511624243952",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.14301423115",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000109"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.970909778226",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.091737876027",
+            "max_gain": "0.564330815698",
+            "population_pr": "46.136361681",
+            "pr": "43.3850755902"
+          },
+          "tiny": {
+            "auroc": "0.510122227823",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.144832977571",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000119"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.977545362903",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.097797909918",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "43.1703266475"
+          },
+          "tiny": {
+            "auroc": "0.511857358871",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.149465798983",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.000000013"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.981087449597",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.104262127686",
+            "max_gain": "0.533324285544",
+            "population_pr": "46.029566123",
+            "pr": "41.6010160951"
+          },
+          "tiny": {
+            "auroc": "0.986486895161",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.123952264634",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.2605084779"
+          },
+          "zca": {
+            "auroc": "0.986486895161",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.12395227276",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453204",
+            "pr": "53.2605169032"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.974303175403",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0962874758545",
+            "max_gain": "0.570960240016",
+            "population_pr": "47.5322317041",
+            "pr": "43.8380934355"
+          },
+          "tiny": {
+            "auroc": "0.507691532258",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "-0.155501358677",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000146"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.986486895161",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.12395227276",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453204",
+        "pr": "53.2605169032"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.992566784274",
+        "coactivation": "0",
+        "margin10": "0.13025052972",
+        "population_pr": "64",
+        "pr": "57.5875761159"
+      },
+      "orthogonality_error": "1.11022302463e-16",
+      "raw": {
+        "auroc": "0.385341481855",
+        "coactivation": "0.720362903226",
+        "margin10": "-0.156396946279",
+        "population_pr": "3.31233114125",
+        "pr": "3.14873573074"
+      },
+      "rotated": {
+        "auroc": "0.385341481855",
+        "coactivation": "0.720362903226",
+        "margin10": "-0.156396946279",
+        "pr": "3.14873573074"
+      },
+      "scaled": {
+        "auroc": "0.385341481855",
+        "coactivation": "0.720362903226",
+        "margin10": "-0.156396946279",
+        "pr": "3.14873573074"
+      },
+      "seed": 106,
+      "shuffled": {
+        "auroc": "0.484014616935",
+        "coactivation": "0",
+        "margin10": "-0.140647614082"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.981252520161",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0974942334406",
+            "max_gain": "0.58418896064",
+            "population_pr": "46.3730897456",
+            "pr": "41.0408993027"
+          },
+          "tiny": {
+            "auroc": "0.509284274194",
+            "calibration_rank": 29,
+            "coactivation": "0.00181451612903",
+            "margin10": "-0.175287000179",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000283"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.979309475806",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0926582913726",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "43.5766012339"
+          },
+          "tiny": {
+            "auroc": "0.501570060484",
+            "calibration_rank": 12,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.148273539065",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000112"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.963584929435",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0868007257642",
+            "max_gain": "0.598967326593",
+            "population_pr": "46.8476285277",
+            "pr": "42.4175453727"
+          },
+          "tiny": {
+            "auroc": "0.502110635081",
+            "calibration_rank": 13,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.149232269182",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000126"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.980349042339",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0947550191841",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "42.3200165301"
+          },
+          "tiny": {
+            "auroc": "0.505167590726",
+            "calibration_rank": 16,
+            "coactivation": "0.000403225806452",
+            "margin10": "-0.151702664962",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000132"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.984644657258",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.100906691787",
+            "max_gain": "0.534009257825",
+            "population_pr": "46.0083684161",
+            "pr": "40.249767339"
+          },
+          "tiny": {
+            "auroc": "0.988029233871",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.120256764446",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.3245972831"
+          },
+          "zca": {
+            "auroc": "0.988029233871",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.120256774477",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453139",
+            "pr": "53.324605266"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.976047127016",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0933097393707",
+            "max_gain": "0.562586815654",
+            "population_pr": "47.9307147786",
+            "pr": "42.5168351024"
+          },
+          "tiny": {
+            "auroc": "0.516064768145",
+            "calibration_rank": 18,
+            "coactivation": "0.000403225806452",
+            "margin10": "-0.149994139231",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000148"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.988029233871",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.120256774477",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453139",
+        "pr": "53.324605266"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.989856350806",
+        "coactivation": "0",
+        "margin10": "0.130494525912",
+        "population_pr": "64",
+        "pr": "57.0581019455"
+      },
+      "orthogonality_error": "2.22044604925e-16",
+      "raw": {
+        "auroc": "0.357924647177",
+        "coactivation": "0.755040322581",
+        "margin10": "-0.167775728016",
+        "population_pr": "3.31233114125",
+        "pr": "3.0997364252"
+      },
+      "rotated": {
+        "auroc": "0.357924647177",
+        "coactivation": "0.755040322581",
+        "margin10": "-0.167775728016",
+        "pr": "3.0997364252"
+      },
+      "scaled": {
+        "auroc": "0.357924647177",
+        "coactivation": "0.755040322581",
+        "margin10": "-0.167775728016",
+        "pr": "3.0997364252"
+      },
+      "seed": 107,
+      "shuffled": {
+        "auroc": "0.534420362903",
+        "coactivation": "0",
+        "margin10": "-0.125027235823"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.977397933468",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0981899272514",
+            "max_gain": "0.584956819081",
+            "population_pr": "46.3160406869",
+            "pr": "39.8932072686"
+          },
+          "tiny": {
+            "auroc": "0.508744959677",
+            "calibration_rank": 29,
+            "coactivation": "0.00120967741935",
+            "margin10": "-0.175094764947",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000275"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.975459929435",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0943180048298",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "43.3948566147"
+          },
+          "tiny": {
+            "auroc": "0.516735131048",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.142645979405",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000105"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.969737903226",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.091381790377",
+            "max_gain": "0.561111245381",
+            "population_pr": "46.390504469",
+            "pr": "39.2711330533"
+          },
+          "tiny": {
+            "auroc": "0.522522681452",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.142086000941",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000119"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.97693422379",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0967331066882",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "42.1308556389"
+          },
+          "tiny": {
+            "auroc": "0.519896673387",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.145084680145",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000127"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.981353326613",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.102711767151",
+            "max_gain": "0.531557367441",
+            "population_pr": "46.0930964474",
+            "pr": "40.1729059627"
+          },
+          "tiny": {
+            "auroc": "0.986089969758",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.121798606598",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "52.6888830304"
+          },
+          "zca": {
+            "auroc": "0.986089969758",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.121798616522",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453373",
+            "pr": "52.688890789"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.976488155242",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.0974768695866",
+            "max_gain": "0.568604554259",
+            "population_pr": "47.6381513235",
+            "pr": "41.4685895421"
+          },
+          "tiny": {
+            "auroc": "0.524226310484",
+            "calibration_rank": 18,
+            "coactivation": "0.000403225806452",
+            "margin10": "-0.146160838762",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000143"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.986089969758",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.121798616522",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453373",
+        "pr": "52.688890789"
+      }
+    },
+    {
+      "control_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates": {
+        "null": true,
+        "raw": true,
+        "small_n": true,
+        "white": true
+      },
+      "isotropic": {
+        "auroc": "0.990167590726",
+        "coactivation": "0",
+        "margin10": "0.128748999702",
+        "population_pr": "64",
+        "pr": "58.1007866127"
+      },
+      "orthogonality_error": "1.11022302463e-16",
+      "raw": {
+        "auroc": "0.394163306452",
+        "coactivation": "0.639919354839",
+        "margin10": "-0.163018266962",
+        "population_pr": "3.31233114125",
+        "pr": "3.25491581738"
+      },
+      "rotated": {
+        "auroc": "0.394163306452",
+        "coactivation": "0.639919354839",
+        "margin10": "-0.163018266962",
+        "pr": "3.25491581738"
+      },
+      "scaled": {
+        "auroc": "0.394163306452",
+        "coactivation": "0.639919354839",
+        "margin10": "-0.163018266962",
+        "pr": "3.25491581738"
+      },
+      "seed": 108,
+      "shuffled": {
+        "auroc": "0.524587953629",
+        "coactivation": "0",
+        "margin10": "-0.129039065657"
+      },
+      "sweep": {
+        "128": {
+          "shrink": {
+            "auroc": "0.977333669355",
+            "calibration_rank": 29,
+            "coactivation": "0",
+            "margin10": "0.0983819776015",
+            "max_gain": "0.581177529682",
+            "population_pr": "46.4595540919",
+            "pr": "42.6401075832"
+          },
+          "tiny": {
+            "auroc": "0.48365171371",
+            "calibration_rank": 29,
+            "coactivation": "0.00100806451613",
+            "margin10": "-0.19136410216",
+            "max_gain": "31622.7766017",
+            "population_pr": "35.000000032",
+            "pr": "35.0000000284"
+          }
+        },
+        "24": {
+          "shrink": {
+            "auroc": "0.975355342742",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "0.0934282385286",
+            "max_gain": "0.581683592921",
+            "population_pr": "49.4567537721",
+            "pr": "45.1622769297"
+          },
+          "tiny": {
+            "auroc": "0.495871975806",
+            "calibration_rank": 12,
+            "coactivation": "0",
+            "margin10": "-0.14978959866",
+            "max_gain": "31622.7766017",
+            "population_pr": "52.0000000166",
+            "pr": "52.0000000113"
+          }
+        },
+        "32": {
+          "shrink": {
+            "auroc": "0.963441280242",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "0.0915517241016",
+            "max_gain": "0.576016686682",
+            "population_pr": "46.6161003486",
+            "pr": "43.7933984132"
+          },
+          "tiny": {
+            "auroc": "0.495902217742",
+            "calibration_rank": 13,
+            "coactivation": "0",
+            "margin10": "-0.15162125328",
+            "max_gain": "31622.7766017",
+            "population_pr": "51.0000000183",
+            "pr": "51.0000000124"
+          }
+        },
+        "48": {
+          "shrink": {
+            "auroc": "0.976301663306",
+            "calibration_rank": 16,
+            "coactivation": "0",
+            "margin10": "0.0949779111857",
+            "max_gain": "0.581683592921",
+            "population_pr": "48.0826594789",
+            "pr": "44.0416529803"
+          },
+          "tiny": {
+            "auroc": "0.490434727823",
+            "calibration_rank": 16,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.159388383144",
+            "max_gain": "31622.7766017",
+            "population_pr": "48.0000000183",
+            "pr": "48.0000000136"
+          }
+        },
+        "512": {
+          "shrink": {
+            "auroc": "0.980109627016",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.102363205229",
+            "max_gain": "0.534148595666",
+            "population_pr": "46.0021366287",
+            "pr": "41.9644553388"
+          },
+          "tiny": {
+            "auroc": "0.987269405242",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.119853601971",
+            "max_gain": "1.23442679876",
+            "population_pr": "57.9735327388",
+            "pr": "53.744476773"
+          },
+          "zca": {
+            "auroc": "0.987269405242",
+            "calibration_rank": 64,
+            "coactivation": "0",
+            "margin10": "0.119853612256",
+            "max_gain": "1.23442585918",
+            "population_pr": "57.9735453126",
+            "pr": "53.7444855258"
+          }
+        },
+        "64": {
+          "shrink": {
+            "auroc": "0.97521547379",
+            "calibration_rank": 18,
+            "coactivation": "0",
+            "margin10": "0.095854808651",
+            "max_gain": "0.562976883309",
+            "population_pr": "47.9454988668",
+            "pr": "44.0417352226"
+          },
+          "tiny": {
+            "auroc": "0.499014616935",
+            "calibration_rank": 18,
+            "coactivation": "0.000201612903226",
+            "margin10": "-0.160076066037",
+            "max_gain": "31622.7766017",
+            "population_pr": "46.0000000198",
+            "pr": "46.0000000151"
+          }
+        }
+      },
+      "white": {
+        "auroc": "0.987269405242",
+        "calibration_rank": 64,
+        "coactivation": "0",
+        "margin10": "0.119853612256",
+        "max_gain": "1.23442585918",
+        "population_pr": "57.9735453126",
+        "pr": "53.7444855258"
+      }
+    }
+  ],
+  "tie_ranks": {
+    "average": [
+      "2",
+      "2"
+    ],
+    "stable": [
+      1,
+      3
+    ]
+  }
+}

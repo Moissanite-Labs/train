@@ -1,0 +1,9 @@
+name = "WeightSpaceHolonomy"
+version = "0.1.0"
+defaultTargets = ["WeightSpaceHolonomy", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "WeightSpaceHolonomy"
+
+[[lean_lib]]
+name = "VerifyAxioms"

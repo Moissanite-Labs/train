@@ -1,0 +1,6 @@
+name = "PRCollapseWhiteningCert"
+defaultTargets = ["PRCollapseWhiteningCert", "VerifyAxioms"]
+[[lean_lib]]
+name = "PRCollapseWhiteningCert"
+[[lean_lib]]
+name = "VerifyAxioms"

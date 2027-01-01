@@ -1,0 +1,23 @@
+{
+  "schema": "silitrain.lean.ast_signature_lock.v1",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "total_locked_theorems": 13,
+  "module_counts": {
+    "WeightSpaceHolonomy": 13
+  },
+  "locked_signatures": {
+    "WeightSpaceHolonomy.affine_eval": ": Lock.affine_eval",
+    "WeightSpaceHolonomy.affine_comp": ": Lock.affine_comp",
+    "WeightSpaceHolonomy.affine_chain": ": Lock.affine_chain",
+    "WeightSpaceHolonomy.edit_iff": ": Lock.edit_iff",
+    "WeightSpaceHolonomy.lora_span": ": Lock.lora_span",
+    "WeightSpaceHolonomy.lora_left_inverse": ": Lock.lora_left_inverse",
+    "WeightSpaceHolonomy.projector_compile": ": Lock.projector_compile",
+    "WeightSpaceHolonomy.multitask": ": Lock.multitask",
+    "WeightSpaceHolonomy.residual_iff": ": Lock.residual_iff",
+    "WeightSpaceHolonomy.integer_scale": ": Lock.integer_scale",
+    "WeightSpaceHolonomy.frobenius_bound": ": Lock.frobenius_bound",
+    "WeightSpaceHolonomy.bottleneck": ": Lock.bottleneck",
+    "WeightSpaceHolonomy.witness4": ": Lock.witness4"
+  }
+}

@@ -1,0 +1,8 @@
+name = "OrthGateWhiteCert"
+defaultTargets = ["OrthGateWhiteCert", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "OrthGateWhiteCert"
+
+[[lean_lib]]
+name = "VerifyAxioms"
