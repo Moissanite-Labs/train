@@ -11,6 +11,7 @@ help:
 
 test:
 	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B tests/test_silitrain_cpu.py
+	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B tests/test_bio_convergence.py
 
 selftest:
 	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B silitrain/cli.py selftest --json
@@ -22,6 +23,12 @@ test-3mode:
 	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B tests/test_silitrain_cpu.py > "$$out_b"; \
 	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -O -B tests/test_silitrain_cpu.py > "$$out_ob"; \
 	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B -W error tests/test_silitrain_cpu.py > "$$out_we"; \
+	cmp -s "$$out_b" "$$out_ob"; \
+	cmp -s "$$out_b" "$$out_we"; \
+	cat "$$out_b"; \
+	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B tests/test_bio_convergence.py > "$$out_b"; \
+	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -O -B tests/test_bio_convergence.py > "$$out_ob"; \
+	CUDA_VISIBLE_DEVICES="" PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -I -B -W error tests/test_bio_convergence.py > "$$out_we"; \
 	cmp -s "$$out_b" "$$out_ob"; \
 	cmp -s "$$out_b" "$$out_we"; \
 	cat "$$out_b"; \

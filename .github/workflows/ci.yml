@@ -93,6 +93,13 @@ jobs:
           cmp -s /tmp/st_test_b.json /tmp/st_test_we.json
           cat /tmp/st_test_b.json
 
+          python3 -I -B tests/test_bio_convergence.py > /tmp/st_bio_b.json
+          python3 -I -O -B tests/test_bio_convergence.py > /tmp/st_bio_ob.json
+          python3 -I -B -W error tests/test_bio_convergence.py > /tmp/st_bio_we.json
+          cmp -s /tmp/st_bio_b.json /tmp/st_bio_ob.json
+          cmp -s /tmp/st_bio_b.json /tmp/st_bio_we.json
+          cat /tmp/st_bio_b.json
+
           python3 -I -B silitrain/cli.py selftest --json > /tmp/st_cli_b.json
           python3 -I -O -B silitrain/cli.py selftest --json > /tmp/st_cli_ob.json
           python3 -I -B -W error silitrain/cli.py selftest --json > /tmp/st_cli_we.json
@@ -102,5 +109,5 @@ jobs:
 
           silitrain --help
           silitrain selftest --json >/dev/null
-          rm -f /tmp/st_test_*.json /tmp/st_cli_*.json
+          rm -f /tmp/st_test_*.json /tmp/st_bio_*.json /tmp/st_cli_*.json
           echo "R4_3X_ISOLATED_PARITY_PASS=1"
