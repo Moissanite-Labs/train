@@ -51,4 +51,4 @@ silitrain = "silitrain.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["silitrain*"]
+include = ["silitrain*", "exact_es_cert*"]

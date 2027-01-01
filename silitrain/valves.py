@@ -42,7 +42,7 @@ class AdapterSubspaceSpec:
 
 
 def build_gemma4_h1_kv_hub_spec(lora_rank: int = 4) -> AdapterSubspaceSpec:
-    """Build Gemma-4 Form-A H1 shared-KV hub subspace spec (46 linears, 0 valves)."""
+    """Build a sandwich-norm H1 shared-KV hub subspace spec (46 linears, 0 valves)."""
     require(lora_rank >= 1, "BAD_RANK", "lora_rank must be >= 1")
     layers = tuple(range(10, 28))
     by_layer: dict[int, tuple[str, ...]] = {
@@ -74,7 +74,7 @@ def build_gemma4_h2_calm_valves_spec(
     valve_sigma: float = 0.0005,
     lora_rank: int = 4,
 ) -> AdapterSubspaceSpec:
-    """Build Gemma-4 Form-A H2 KV-hub + sanctuary calm-valve spec (47 linears, 84 valve tensors)."""
+    """Build a sandwich-norm H2 KV-hub + sanctuary calm-valve spec (47 linears, 84 valve tensors)."""
     sig_v = require_positive(valve_sigma, "valve_sigma")
     require(lora_rank >= 1, "BAD_RANK", "lora_rank must be >= 1")
     kv_hub = list(range(10, 15))
@@ -135,7 +135,7 @@ def build_qwen25_native_valve_spec(
     lora_rank: int = 4,
     valve_sigma: float = 0.002,
 ) -> AdapterSubspaceSpec:
-    """Build Qwen2.5-1.5B Pre-Norm L10..26 q/o/down_proj + 87,040 native continuous valve spec."""
+    """Build a pre-norm L10..26 q/o/down_proj + 87,040 native continuous valve spec."""
     require(0 <= layer_start <= layer_end < 28, "QWEN_LAYER_RANGE", "Invalid Qwen2.5 layer range")
     require(lora_rank >= 1, "BAD_RANK", "lora_rank must be >= 1")
     sig_v = require_positive(valve_sigma, "valve_sigma")

@@ -1,0 +1,774 @@
+{
+  "killed": 128,
+  "outcomes": [
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "4f6b6966f1428f626b2f2d3bead29ec22a52fca293396e7419db9f6f1b9fe6ad",
+      "test": "tests.test_exact_es.TransformTests.test_sylvester"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "6973628514e5d28eb0b5e51214396179d99551ea7d165eb9604aaffbab89253c",
+      "test": "tests.test_exact_es.TransformTests.test_sylvester"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "cd6d06f753a796b872249f6efc73027f857cc2eb4a7b8dad7c1738cac9516b34",
+      "test": "tests.test_exact_es.TransformTests.test_sylvester"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "361ff9a2a2e40141aca697be6337eb56df74071a33d183e0148cc7de7226278e",
+      "test": "tests.test_exact_es.TransformTests.test_paley"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "db870f3b2089146f9f5dc76d11d4652cbc1cf9687669fd5a93330e01a45113b3",
+      "test": "tests.test_exact_es.TransformTests.test_paley"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "803aff18f1069b7058770ddd707535a098d0f294fdffa177b5eec98a797d9108",
+      "test": "tests.test_exact_es.TransformTests.test_paley"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "1d8280335ca283dddc35d0ab3f5d5825be52560d57e2ec9284b39223af50f2ad",
+      "test": "tests.test_exact_es.TransformTests.test_paley"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "2060f31c02b7a99786601c901458940e4959b920388d9b8f613d1bfdcbe44806",
+      "test": "tests.test_exact_es.TransformTests.test_paley"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "1f869c86ce1c4fc8a9c64513778a5e0d464ab72525ca81a91da3ec946fc8a90b",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "6a3ac0b51737bef3a235a46df0cc19dffcc02f5b44a220a304ee517d0cefea6f",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "a7a146c1e3bcff373c92b118a3d0407caef7e6061725aae8c1a3e48c462e6959",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "1025aed3ced71f79a21a9c47698b3ccca1088b4373e871c5928dbaa2d52c94a8",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "29c7a99009d82dfb5775109f4e8bb4332aa0047db29a5da2837e6cae45767a4a",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "35b24df0dc720f301e0d7155a20fa2fcbe113d662f951c91526a4e173a0d0630",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "705d61ab399943fd69d3b55c54a9850c25641a2a1d4aea53baf861bb5fe3dda2",
+      "test": "tests.test_exact_es.TransformTests.test_subset"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "701fe746cafa9c7b8806e8d67cafb10d8c2825386bba37c09bb7de442b49bf35",
+      "test": "tests.test_exact_es.TransformTests.test_recovery"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "555029f809ebb19110cc19124a400234941f2aecacd417f48d638b1baa42509a",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "5eb47e17de83079e5f1e43f9d58acf503bd3086fe3c53f7ebf5074d4c645f9a9",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "3c80e05ef41bff341301e4335e8c1f97a75e6dd0cd54516a7ab68686221955cd",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "0d20947b26e7cd7358b13e5c94902448ad8fdc751e94d973a2aa9f5d3e2248fb",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "92e9b49929be3eab8ebede08be2fec783d0c88613b1cb02ca2e29b411240eefd",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "1ed74b3ae2c1c4f08d66468140af4f64dfc8e2a862853e6263a2bd95d70bd7cd",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "70adc24c577401c1f938fb9350b4c2fe4c25a996cbc6a0a05f2e3f84cadc93e0",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "8b6a3423e577bf2062305249250186b85fc54b1396fe7079b4ec7e58d336c068",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "4202f7991c65ba42f4cc9e53fe01ccfdaed43caab745bc7bab8122e0832f57f5",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/hadamard.py",
+      "sha256": "af6c05477353089ced1ee9cef5c76331d2710d9592936b9b1f7272f25140615b",
+      "test": "tests.test_exact_es.TransformTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "45298fe6d1f437e16d66c165a89761682ed27ef2541471423931ee20858816c4",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "e99735bd3348899f8fc98aac1af395f7143e9665afa36c96f93eca7bdd179366",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "86f46f8fb8ee6d3e27a1670485f2f63d16f090dd1aa3782464634c79749e561f",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "c0eeacd941df921cd4c504429f795b1f65831eb28751ad63c7fbb82a0988095d",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "f637feb10c52cb159c55e65d90903b1d2fd4af92ff4070e4e2544cb651e47766",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "118266dfc8cf0b75c0ad20869eef540dbfa2e00ebe61d7070c703358d94ad96f",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "609020d0e6e93cf76abd79ac5fbb50f422a48ca997091710108aefa73557e238",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "577c5e9f3003b99fbb413b4f2c60f6bd234a96cba9e7711a088ea677da9fac2c",
+      "test": "tests.test_exact_es.MomentTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "b23d8855920932a683125c57871b0193e328430e7740f0a661fcd2af9ea57c67",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "520157868a7496e2ed8dd5b7d9704abaf7ad24096e2f98d73e1636b89ce1e575",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "ef2d1f8dec949aa8a74602b1ae402e5eca4f1c72c798e86877860afaf12693d1",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "99ccd209922ae52e962580967bea8d30ed424615a95a710373254ccc62bef640",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "2820fea4dd2323597cc9ced346509265e9da68f48b04a4ff189df3fb0200f746",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "9d53636d5c1c5954736e78129fb089d398e8b0cd283e3a9483fa8fa5bddfabd6",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "5d67e05ad248c6fbe6768cd935fde8aa2372cbe0840aca4cd205dc1be09d4750",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "e05326eb48586a9b7bc7d9c0c5fc4492e3b9c02b451e965d3a03cb270fc58361",
+      "test": "tests.test_exact_es.MomentTests.test_gaussian"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "f149742325877f600c3c471f4b5274653dcf9bd2193e3d78c5554863e1525aee",
+      "test": "tests.test_exact_es.MomentTests.test_blocks"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "5a64a3f4c03dbbe2f8cd7977bc3020e54f9f5404924742d6ef721249f612a026",
+      "test": "tests.test_exact_es.MomentTests.test_blocks"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "9358b8e4e6179e762f7f344cf580ef90573ce90bd5c90043e5b06e3186de8dfe",
+      "test": "tests.test_exact_es.MomentTests.test_blocks"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "d39be5ee103019d4d081d563b8fb4bd90771c6b598efaebfad7a3629d8074def",
+      "test": "tests.test_exact_es.MomentTests.test_blocks"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "d90e77f084d2553b6c5d9ad93adfb0e5f8832a43ff0acfe8163a86e44d0e6ce9",
+      "test": "tests.test_exact_es.MomentTests.test_blocks"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "c30a20da45a433c8f1f9c6f4528def968698b433658e224882f472fa8419feac",
+      "test": "tests.test_exact_es.MomentTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "4e8a9a6c02f8a7f0c8e3d3a87acb264f2f41c9aa2187f2037c5971d11fb8d8f1",
+      "test": "tests.test_exact_es.MomentTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "06acf0b4bf256da10c4a139e0150c680fc4f0fb76a41fb4f5eb35a4d9c471d01",
+      "test": "tests.test_exact_es.MomentTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/moments.py",
+      "sha256": "5b6d7f46597ad6445ff7f4fd04616b390020b911d4387fd7a9ee0ab3654290d7",
+      "test": "tests.test_exact_es.MomentTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "20906b0c8e95364d192aca7a1994d0076f6024e01deb293940c7538ea6ab636e",
+      "test": "tests.test_states.PrefixTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "7eb3229a9d1ead3e705c2c17eb69e7453473246180bb6a746b84d37278db786c",
+      "test": "tests.test_states.PrefixTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "86f8d2f9d28f02f96a0a43931c1e3b471db79fca11f21d26fa794f5394730358",
+      "test": "tests.test_states.PrefixTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "5bebe04c0f27ffa523a1b209459ab12551d95de83c7e7d591dbfa38ea8af21f0",
+      "test": "tests.test_states.PrefixTests.test_reuse"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "9a841f09822f3ef53dd8a51f72bdc313f9eab852f4309a283b79727c1edaffb1",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "2416a4a631834b20548470bb76afd204763f997100035c433d7c17c0ceb9260a",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "2a2154a426bd481f611d5f0883f0a0caa17815fe847ed492ec96ba82eecb6cec",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "f32aef91cf2be7b5276f7649f55f51439f941c7093a549d60eae0c5c15ebcf60",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "db7ac0f9bc144d72435fc0d60c647160fb31ef4ccdda093a0f157ca2463420b8",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "dacf14120b30f0b70923457007deacb41460206983de204aac4e3129b030aa46",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "16f8a17bf59dd49b1aea1f510be0c42a39994987d0b359a672fd84caa323c1f9",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "8a347198c10f0503eb3156d9706cc9fd36caa2f2cf80e94878db30eb4a140910",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "20412d84fc6a5da307d287d01351f3cfbfed4f3a9a24902490f3b7c7227c3d6f",
+      "test": "tests.test_states.PrefixTests.test_all_splits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "f5d26be9a0675bd905b55e30715de8d6228af29b3360f1169d6a977405934385",
+      "test": "tests.test_states.PrefixTests.test_stale_cache"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "a634dd8f0d770f30bb978cb89d2d1a51933ae27ecd38a7c85c9bbb16978e18a0",
+      "test": "tests.test_states.PrefixTests.test_stale_cache"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "51bb48bc83d1e3b0c02410e0c2436f4768883044d006c01e0785f255b82b80d8",
+      "test": "tests.test_states.PrefixTests.test_stale_cache"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "bdba528bed4274f78bcec6e6791fb3effc3829c2be4d0fb53ce7a474e1b159ff",
+      "test": "tests.test_states.PrefixTests.test_stale_cache"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "135f22f290be348f36e417edecdc444789c7057fbab38d2cbd1a06a719e7c6b2",
+      "test": "tests.test_states.PrefixTests.test_float_paths"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "7d3c85f506af4aac7012c0f4a47f88903fdb75bc6901dfcc3d3703bec03974e2",
+      "test": "tests.test_states.PrefixTests.test_float_paths"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "790329d3aefacac776975b1b21dee855732d67dc164eeb60fa83c3d80a0e462e",
+      "test": "tests.test_states.PrefixTests.test_distance"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/prefix.py",
+      "sha256": "a764e175fea4e9bd708deb9a55d3c48122921b683f69d66cf3288f60e5de7b43",
+      "test": "tests.test_states.PrefixTests.test_distance"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "aa4fb4b5688ea585fde30f4abde6262a7bc0a4963c4c79098abdf22602564aff",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "3b3b09a45477d10a17ace06323cdec960d2e1ff2fe7c6e9b0e93fccc2d585211",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "0e9f537bb3a94725626eb70520f3b6058be8257d9de6c4f266062de4f62f35e3",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "68443bef924ef5ab427fa40e2ccb4e3c77f84a3eaeb5e78906ee841fc4c54ca5",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "6b4ec193f2281c958d5a5ce123d39db56a866dc798bd5e0d58d9f2b240762d16",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "89305f71e6641344670f098b4305bb195c422ff08902dee55e39d75791256bc7",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "ac2c444230183c1eb4e533c35556fb98d118c68dc4c8d9f0d24288998b0efbb5",
+      "test": "tests.test_states.ValveTests.test_threshold"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "7499d7359c2857645b9c34ca7c2d225ad8018e1c169d9997c13b2acfa94d5132",
+      "test": "tests.test_states.ValveTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "4c459e6d27d38817df647b368ce64b97cfc2b961615b5817f61481d12953e3fd",
+      "test": "tests.test_states.ValveTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "e795e32cc2df91bd2a769e4f2f9c3ccc6c90e541746869f01d41a8efd30f78ba",
+      "test": "tests.test_states.ValveTests.test_projection"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "bedee8fd887e69ff556b3e1601f88284dd9546fc22ddf0d6f5614be1b5b5c5ab",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "8fcf7a48ac187f65b32be6d9cf44d61871df20ddcc8315c631bda31990dfadcb",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "bdfecf514150bb69385f47018b8c540713aa2382b27495abb50ead33c37833a9",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "2afdb1fa1ae10a8a246c09a064537308e2fb226e45b29ddf30555fb2693b0618",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "ba014a878e144c84ab519dd7f8a33a5045eca4e4c9307cb0bf0215c518c73e0c",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "53d5a474af28279e25bef8da6480c8dad15e529feebd8006ca5668823739c618",
+      "test": "tests.test_states.ValveTests.test_safe_commit"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "73fe96614051dad50d477ea6994d0675fac65c24b3cd607869b9f6007debff54",
+      "test": "tests.test_states.ValveTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "5128ea942f9bda55f9dadb1f7167a9b2d930a1e60d24ac2b8d1ad71388a867a8",
+      "test": "tests.test_states.ValveTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "f6d6c5e0086be49726b9718d7c84ef31ae283c87c62daa5f3f8c022f8dc67449",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "9acb8e6aa50d0b8969f2e3a491acd0dcd21bce66c627a9870f3893e9fa99e41d",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "79fbf8118a310ada67d29bb51cdd77a398b37f17f6986f79c70a55735e3f230c",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "374e08debf29c430111da6aa16c3aaf8fbaba0131b6c48d9c1a8373964bf9bc8",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "3a54b842b228b1fece16bfd04644f912b36b4ff313eaf756cd400f0680658895",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "abacdce5a2d2fc86175d6b0ed5736a4953302c7ef0e4f9bf563fb131b5713b5a",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "dbb86bf0320ba5337e019413004f913892eddc061cfa309276b7046c6d69b1d0",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "exact_es_cert/valve.py",
+      "sha256": "825128ef2e3b40f7ffad643958984d90108e176851a05442688a10870ade6d5b",
+      "test": "tests.test_states.ValveTests.test_native_orbits"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "58b26a194faac719d5ab626452d60264d6b43b6bf54e3fe156ef5a6ba3f1169b",
+      "test": "tests.test_c_engine.EngineTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "8172f53cf556cad4602e96f4abbf7c8f646b5fea3ff324a2822a893694774933",
+      "test": "tests.test_c_engine.EngineTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "e7872b16d71106676f11f5934113f1b20109723a244658f51669c51236433a20",
+      "test": "tests.test_c_engine.EngineTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "f23b18caf2aad12ce3a2a3149523991e642d3d565fb872498e7735b2333767e2",
+      "test": "tests.test_c_engine.EngineTests.test_overflow"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "4efadfae65ae10355ca2c3d7622379debd42c28a1170093289e63cb94855324b",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "a1bc481803ef3c0116ac32cb699f403d2b2797eeb5aa2740d49a7cdb775ba50a",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "4b8ad81cca2600d17eb612be1d9b7a74cd7de8a74063b448c0f1d338a6cb89b4",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "fbd202b9548352085ee7ec126f4ad3452c3c88ba6d951501c145105dad0f6ea3",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "76a5dcc3c30826f1eb31eb86cf50144223f60cf8caf608bf97655a3e5bbc9fad",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "6f02ecd8f1103a826b584a3b2a4a25741f4b147d240cbd5c88d5c9eb91c7dfc0",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "f241c914743161389ca0ffa1aab57c0fa96407dc5a3de375ca20319572ac62bc",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "055c6cfead796c9ed52cbc92182090725b689876ea4ff236e56ec292f8081ede",
+      "test": "tests.test_c_engine.EngineTests.test_quadratic"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "7f6c6199105a62c28aadd0c3088937428d5dfdb6f01bb324ce8e37fb925faad9",
+      "test": "tests.test_c_engine.EngineTests.test_fwht"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "0e5681952f697673ad7c7635b8d78c141d0aeb1c8f1bbe8ce0c0c48debcd5384",
+      "test": "tests.test_c_engine.EngineTests.test_fwht"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "4f6f4ecd963297bcab8563ac5f82eecaf4d2a4bfd209f87807fde3de53e61c9d",
+      "test": "tests.test_c_engine.EngineTests.test_step"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "6b14608f611ad8b3f8e2b584cd6a2b04216a4c1f3a2c10294738b9d46bbd4602",
+      "test": "tests.test_c_engine.EngineTests.test_step"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "e2603daf4afde9fdc902be8df68a003e715ed0fb6e6976eef9189443692065bb",
+      "test": "tests.test_c_engine.EngineTests.test_step"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "81fe208e0f77518f91e16f50bb0733a515602f94c211960b427868f986e2ab3d",
+      "test": "tests.test_c_engine.EngineTests.test_rollout"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "1d79075ce09e3c394e5f9174a5d1efe2638fc0e23cb2acba0e25e588ecdc0939",
+      "test": "tests.test_c_engine.EngineTests.test_rollout"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "8a1412a7437649c27438064f9b17f751802c641d28f9479658415fdbbe6a4edc",
+      "test": "tests.test_c_engine.EngineTests.test_rollout"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "1ab29f9a5bdcc6f04efd514e15a2f3cecf39517a09e36e6d7b33e039cd9255fa",
+      "test": "tests.test_c_engine.EngineTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "faf73102bcc9527e6f04e93d154c76ad5978fa2ecfc983776c137b7aecd17080",
+      "test": "tests.test_c_engine.EngineTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "b76555c66d4ced1be446b056c1172a359d8cc9a656bb27877804b2811eb81ca8",
+      "test": "tests.test_c_engine.EngineTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "7dc10a3d464e98597d8cff563d9c914035627e11480f17106ac8e9bab01d7a25",
+      "test": "tests.test_c_engine.EngineTests.test_invalid"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "fff933d22752d1b8678b41340f669d120c36e6ccf0d2274a7bf62e13046152d7",
+      "test": "tests.test_c_engine.EngineTests.test_fwht"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "1a80d8184f44b7240af24a41ad58f676c41812ad363b4d61bba1516c30482b8d",
+      "test": "tests.test_c_engine.EngineTests.test_fwht"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "2fba4a95d5379a70d684ce9a855125effa12706564b2aa43f71838b6a11ff304",
+      "test": "tests.test_c_engine.EngineTests.test_fwht"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "c47ba9c70f6c1f8f5c70eea986859f788eeb01bc0914410605b1b7918760bab7",
+      "test": "tests.test_c_engine.EngineTests.test_step"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "dcf96e46a0d8fa24f2ededdbc032fcd219a9ab1a6265b589cb0818ce1e360ece",
+      "test": "tests.test_c_engine.EngineTests.test_step"
+    },
+    {
+      "killed": true,
+      "path": "csrc/orthogonal_es_avx512.c",
+      "sha256": "da056a3a27598b60ce0ab11f082459b72805d8843bc6ae04c32d88a12899bbf5",
+      "test": "tests.test_c_engine.EngineTests.test_rollout"
+    }
+  ],
+  "total": 128
+}

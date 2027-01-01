@@ -1,0 +1,66 @@
+"""One source substitution per mutant, with its designated falsification test."""
+
+
+def _group(module, case, changes):
+    for test, old, new in changes:
+        yield (f"exact_es_cert/{module}.py", old, new,
+               f"tests.test_exact_es.{case}Tests.test_{test}")
+
+
+MUTANTS = [
+    *_group("hadamard", "Transform", [
+        ("sylvester", "left + right", "left - right"),
+        ("sylvester", "left - right", "right - left"),
+        ("sylvester", "i & j", "i | j"),
+        ("paley", "q += 4", "q += 2"),
+        ("paley", "pow(j - i,", "pow(i - j,"),
+        ("paley", "(q - 1) // 2", "(q + 1) // 2"),
+        ("paley", "i == 0 or j == 0", "i == 0"),
+        ("paley", "out[j] +=", "out[j] -="),
+        ("subset", "sigma * s * h", "sigma * h"),
+        ("subset", "s * y /", "y /"),
+        ("subset", "x + t for", "x - t for"),
+        ("subset", "x - t for", "x + t for"),
+        ("subset", "rational(plus) -", "rational(plus) +"),
+        ("subset", "2 * sigma * p", "2 * sigma * design.n"),
+        ("subset", "weights[i] =", "weights[0] ="),
+        ("recovery", "fwht(values)[:self.d]", "fwht(values)[-self.d:]"),
+        ("invalid", "type(n) is not int", "not isinstance(n, int)"),
+        ("invalid", "or n < 1", "or n < 0"),
+        ("invalid", "if n & (n - 1):", "if n == 1:"),
+        ("invalid", "type(i) is not int", "not isinstance(i, int)"),
+        ("invalid", "0 <= i < self.n", "0 <= i <= self.n"),
+        ("invalid", "or sigma <= 0", "or sigma < 0"),
+        ("invalid", "or len(set(indices)) != p", ""),
+        ("invalid", "len(signs) != design.d", "len(signs) > design.d"),
+        ("invalid", "abs(s) != 1", "abs(s) > 1"),
+        ("invalid", "type(value) not in (int, Q)", "not isinstance(value, (int, Q))"),
+    ]),
+    *_group("moments", "Moment", [
+        ("quadratic", "n - p, p *", "n + p, p *"),
+        ("quadratic", "p * (n - 1)", "p * n"),
+        ("quadratic", "norm if i == j", "norm if i != j"),
+        ("quadratic", "2 * a[i]**2", "a[i]**2"),
+        ("quadratic", "diag + a[i]", "diag - a[i]"),
+        ("quadratic", "Q(1, positive(p))", "Q(1, positive(p) + 1)"),
+        ("quadratic", "self.covariance[i][j] +", "self.covariance[i][j] -"),
+        ("quadratic", "sum(row[i] for", "sum(row[0] for"),
+        ("gaussian", "c * k * _dot", "c * _dot"),
+        ("gaussian", "r >= 3", "r > 3"),
+        ("gaussian", "comb(k, r)", "comb(k, r - 1)"),
+        ("gaussian", "sigma**(r - 1)", "sigma**r"),
+        ("gaussian", "base**(k - r)", "base**(k - r + 1)"),
+        ("gaussian", "range(1, k, 2)", "range(1, k, 1)"),
+        ("gaussian", "raw - mean", "raw + mean"),
+        ("gaussian", "mask ^=", "mask |="),
+        ("blocks", "scale + (1 - scale)", "scale * (1 - scale)"),
+        ("blocks", "xor ^= j", "xor |= j"),
+        ("blocks", "mu**2", "mu**2 / Q(2)"),
+        ("blocks", "return scale * (sum(r[i]", "return scale * (sum(r[j]"),
+        ("blocks", "if law == \"fixed\":", "if law == \"hd\":"),
+        ("invalid", "or h != tuple(zip(*h))", ""),
+        ("invalid", "or p > design.n", "or p > design.n + 1"),
+        ("invalid", "design.d != d", "design.d < d"),
+        ("invalid", "if sigma <= 0:", "if sigma == 0:"),
+    ]),
+]
